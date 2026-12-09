@@ -6,6 +6,20 @@ Reconstructed from this repository's git history: each release lists the
 feature and fix commits it carried. Version bumps, screenshot additions
 and CI syncs are left out.
 
+## [1.5.0] - 2026-12-09
+
+### Added
+- Records (menu → Records): levels solved, best time per difficulty and
+  the streak of days with a level solved, without a hint or the solution.
+- The Dashboard marks the Daily Challenge done once today's level is
+  solved, rather than as soon as it is opened.
+
+### Changed
+- Picks up game-common 1.24.0: the shared Display setting (larger text,
+  thicker grid lines, landscape controls on the left), Records and Daily
+  Challenge solves, board zoom where cells are small.
+
+
 ## [1.4.8] - 2026-12-09
 
 ### Changed
