@@ -128,7 +128,11 @@ function SokobanBoardWidget:paintTo(bb, x, y)
     self.paint_rect = Geom:new{ x = x, y = y, w = self.w, h = self.h }
     local board = self.board
     local cell  = self.cell
-    local thin  = 1
+    -- Display setting: thick grid lines (game_display.lua, loaded by the
+    -- screen): the white gap round each floor cell and the box outlines.
+    local lw    = require("game_display").lineWidth
+    local thin  = lw(1)
+    local pad   = lw(math.max(1, math.floor(cell * 0.06)))
 
     bb:paintRect(x, y, self.w, self.h, C_BG)
 
@@ -143,7 +147,6 @@ function SokobanBoardWidget:paintTo(bb, x, y)
             local ch = board.grid[r][c]
             local cx = x + (c - 1) * cell
             local cy = y + (r - 1) * cell
-            local pad = math.max(1, math.floor(cell * 0.06))
 
             if ch ~= SokobanBoard.CELL_WALL and not inside[r][c] then
                 bb:paintRect(cx, cy, cell, cell, C_OUTSIDE)

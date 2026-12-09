@@ -6,6 +6,15 @@ Reconstructed from this repository's git history: each release lists the
 feature and fix commits it carried. Version bumps, screenshot additions
 and CI syncs are left out.
 
+## [1.5.1] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.25.0: board zoom with clue bands on every side,
+  board refreshes through the screen.
+- Thick grid lines from the shared Display setting (title-bar menu →
+  Display) now reach the gaps between the floor cells and the box outlines.
+  Thin grid lines draw exactly as before.
+
 ## [1.5.0] - 2026-12-09
 
 ### Added
